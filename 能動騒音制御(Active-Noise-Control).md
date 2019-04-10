@@ -8,11 +8,11 @@
 ここでは**能動騒音制御**の原理について説明します．
 下記のリンクをアクセスしてください．
 
-1. 歴史
-2. 概要
-3. コントローラの制御
-4. フィードフォワード型能動騒音制御
-5. フィードバック型能動騒音制御
+1. [歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
+2. [概要](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/概要)
+3. [コントローラの制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/コントローラの制御)
+4. [フィードフォワード型能動騒音制御]()
+5. [フィードバック型能動騒音制御]()
 
 ## 参考文献
 
