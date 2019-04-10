@@ -5,8 +5,9 @@
 
 ## 概要
 
-ここでは**能動騒音制御**の原理について説明します．
+ここでは**能動騒音制御**の原理について説明します．  
 下記のリンクをアクセスしてください．
+説明には論文や記事のリンクも掲載しているので，そちらも確認してください．
 
 1. [歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
 2. [概要](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/概要)
