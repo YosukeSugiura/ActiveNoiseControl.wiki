@@ -9,11 +9,10 @@
 下記のリンクをアクセスしてください．  
 説明には論文や記事のリンクも掲載しているので，そちらも確認してください．
 
-1. [歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
-2. [機器の構成](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/機器の構成)
-3. [コントローラの制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/コントローラの制御)
-4. [フィードフォワード型能動騒音制御]()
-5. [フィードバック型能動騒音制御]()
+1. [能動騒音制御の歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
+2. [能動騒音制御の基本構成](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/基本構成)
+3. [フォードフォワード制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フォードフォワード制御)
+
 
 ## 参考文献
 
