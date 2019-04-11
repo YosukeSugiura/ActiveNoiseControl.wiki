@@ -2,7 +2,7 @@
 
 1. [歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)  
 2. [基本構成](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/基本構成)  
-3. [フィードフォワード制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード制御)       
+3. [フィードフォワード型](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード制御)       
  3.1.  [システムモデル](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード型のシステムモデル)   
  3.2. [更新アルゴリズム](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード型の更新アルゴリズム)   
  3.2. [シミュレーション実験](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/シミュレーション実験-フィードフォワード型)
