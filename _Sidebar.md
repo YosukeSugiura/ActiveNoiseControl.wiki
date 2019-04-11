@@ -1,4 +1,4 @@
-[能動騒音制御 Home](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/能動騒音制御-Home)  
+[能動騒音制御 Home](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/Home)  
     1. [歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)  
     2. [基本構成](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/基本構成)  
     3. [フィードフォワード制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード制御) 
