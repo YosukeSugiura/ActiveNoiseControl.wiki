@@ -19,6 +19,13 @@ https://github.com/YosukeSugiura/ActiveNoiseControl
 
 ## 参考文献
 
+#### 書籍  
 - **新版 アクティブノイズコントロール**
   - 著者：西村正治, 宇佐川毅, 伊勢史郎, 梶川嘉延
   - 出版：コロナ社
+
+#### 論文  
+-  [**Active Noise Control: A Tutorial Review**](https://pdfs.semanticscholar.org/8a2e/812fc3c192854cf319cbf9716107a2c00e05.pdf)
+   - Authors : S. M. Kuo and D. R. Morgan
+   - Journal : Proc. of the IEEE, vol.87, no.6, pp.943-973, 1999
+  
