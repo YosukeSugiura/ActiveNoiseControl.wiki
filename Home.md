@@ -29,3 +29,4 @@ https://github.com/YosukeSugiura/ActiveNoiseControl
    - Authors : S. M. Kuo and D. R. Morgan
    - Journal : Proc. of the IEEE, vol.87, no.6, pp.943-973, 1999
   
+##### [次へ "歴史"](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
