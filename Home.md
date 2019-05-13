@@ -15,7 +15,7 @@ https://github.com/YosukeSugiura/ActiveNoiseControl
 1. [能動騒音制御の歴史](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/歴史)
 2. [能動騒音制御の基本構成](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/基本構成)
 3. [フィードフォワード制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードフォワード制御)
-
+4. [フィードバック制御](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードバック制御)
 
 ## 参考文献
 
