@@ -8,3 +8,8 @@
  3.3. [実験1](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/シミュレーション実験１)  
  3.4. [２次経路の推定](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/２次経路の推定)  
  3.5. [実験2](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/シミュレーション実験２) 
+4. [フィードバック型](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードバック制御)       
+ 4.1.  [システムモデル](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードバック型のシステムモデル)   
+ 4.2. [更新アルゴリズム](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/フィードバック型の更新アルゴリズム)  
+ 4.3. [実験3](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/シミュレーション実験３)  
+ 4.4. [実験4](https://github.com/YosukeSugiura/ActiveNoiseControl/wiki/シミュレーション実験４) 
